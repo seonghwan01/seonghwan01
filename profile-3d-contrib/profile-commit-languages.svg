@@ -15,7 +15,7 @@
   <rect x="0.5" y="0.5" width="759" height="299" rx="8" fill="#ffffff" stroke="#d0d7de" />
   <text x="32" y="42" class="title">Commit Languages</text>
   <text x="32" y="64" class="subtitle">Dominant source language per commit authored by @seonghwan01</text>
-  <text x="732" y="42" class="subtitle" text-anchor="end">2025-12-11 / 2026-12-11</text>
+  <text x="732" y="42" class="subtitle" text-anchor="end">2025-12-12 / 2026-12-12</text>
   <g>
     <path d="M 109.640 247.807 A 102 102 0 1 0 158.000 56.000 L 158.000 100.000 A 58 58 0 1 1 130.501 209.067 Z" fill="#b07219" stroke="#ffffff" stroke-width="2"><title>Java 92 code commits</title></path>
 <path d="M 77.540 95.308 A 102 102 0 0 0 109.640 247.807 L 130.501 209.067 A 58 58 0 0 1 112.248 122.352 Z" fill="#3178c6" stroke="#ffffff" stroke-width="2"><title>TypeScript 44 code commits</title></path>
