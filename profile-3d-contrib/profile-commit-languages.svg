@@ -15,38 +15,38 @@
   <rect x="0.5" y="0.5" width="759" height="299" rx="8" fill="#ffffff" stroke="#d0d7de" />
   <text x="32" y="42" class="title">Commit Languages</text>
   <text x="32" y="64" class="subtitle">Dominant source language per commit authored by @seonghwan01</text>
-  <text x="732" y="42" class="subtitle" text-anchor="end">2025-12-15 / 2026-12-15</text>
+  <text x="732" y="42" class="subtitle" text-anchor="end">2025-12-16 / 2026-12-16</text>
   <g>
-    <path d="M 111.152 248.605 A 102 102 0 1 0 158.000 56.000 L 158.000 100.000 A 58 58 0 1 1 131.361 209.520 Z" fill="#b07219" stroke="#ffffff" stroke-width="2"><title>Java 91 code commits</title></path>
-<path d="M 77.181 95.772 A 102 102 0 0 0 111.152 248.605 L 131.361 209.520 A 58 58 0 0 1 112.044 122.616 Z" fill="#3178c6" stroke="#ffffff" stroke-width="2"><title>TypeScript 44 code commits</title></path>
-<path d="M 114.791 65.604 A 102 102 0 0 0 77.181 95.772 L 112.044 122.616 A 58 58 0 0 1 133.430 105.461 Z" fill="#41b883" stroke="#ffffff" stroke-width="2"><title>Vue 12 code commits</title></path>
-<path d="M 133.893 58.890 A 102 102 0 0 0 114.791 65.604 L 133.430 105.461 A 58 58 0 0 1 144.292 101.643 Z" fill="#e38c00" stroke="#ffffff" stroke-width="2"><title>SQL 5 code commits</title></path>
-<path d="M 149.896 56.322 A 102 102 0 0 0 133.893 58.890 L 144.292 101.643 A 58 58 0 0 1 153.392 100.183 Z" fill="#3572A5" stroke="#ffffff" stroke-width="2"><title>Python 4 code commits</title></path>
-<path d="M 158.000 56.000 A 102 102 0 0 0 149.896 56.322 L 153.392 100.183 A 58 58 0 0 1 158.000 100.000 Z" fill="#444444" stroke="#ffffff" stroke-width="2"><title>Other 2 code commits</title></path>
+    <path d="M 110.598 248.317 A 102 102 0 1 0 158.000 56.000 L 158.000 100.000 A 58 58 0 1 1 131.046 209.356 Z" fill="#b07219" stroke="#ffffff" stroke-width="2"><title>Java 90 code commits</title></path>
+<path d="M 78.990 93.491 A 102 102 0 0 0 110.598 248.317 L 131.046 209.356 A 58 58 0 0 1 113.073 121.318 Z" fill="#3178c6" stroke="#ffffff" stroke-width="2"><title>TypeScript 44 code commits</title></path>
+<path d="M 114.273 65.848 A 102 102 0 0 0 78.990 93.491 L 113.073 121.318 A 58 58 0 0 1 133.136 105.600 Z" fill="#41b883" stroke="#ffffff" stroke-width="2"><title>Vue 11 code commits</title></path>
+<path d="M 133.590 58.964 A 102 102 0 0 0 114.273 65.848 L 133.136 105.600 A 58 58 0 0 1 144.120 101.685 Z" fill="#e38c00" stroke="#ffffff" stroke-width="2"><title>SQL 5 code commits</title></path>
+<path d="M 149.792 56.331 A 102 102 0 0 0 133.590 58.964 L 144.120 101.685 A 58 58 0 0 1 153.333 100.188 Z" fill="#3572A5" stroke="#ffffff" stroke-width="2"><title>Python 4 code commits</title></path>
+<path d="M 158.000 56.000 A 102 102 0 0 0 149.792 56.331 L 153.333 100.188 A 58 58 0 0 1 158.000 100.000 Z" fill="#444444" stroke="#ffffff" stroke-width="2"><title>Other 2 code commits</title></path>
     <circle cx="158" cy="158" r="56" fill="#ffffff" />
-    <text x="158" y="154" text-anchor="middle" class="metric">158</text>
+    <text x="158" y="154" text-anchor="middle" class="metric">156</text>
     <text x="158" y="175" text-anchor="middle" class="metric-label">code commits</text>
   </g>
   
         <g transform="translate(330 102)">
           <rect width="16" height="16" rx="3" fill="#b07219" />
           <text x="26" y="13" class="legend-name">Java</text>
-          <text x="278" y="13" class="legend-value">57.6%</text>
-          <text x="360" y="13" class="legend-muted">91 commits</text>
+          <text x="278" y="13" class="legend-value">57.7%</text>
+          <text x="360" y="13" class="legend-muted">90 commits</text>
         </g>
 
         <g transform="translate(330 131)">
           <rect width="16" height="16" rx="3" fill="#3178c6" />
           <text x="26" y="13" class="legend-name">TypeScript</text>
-          <text x="278" y="13" class="legend-value">27.8%</text>
+          <text x="278" y="13" class="legend-value">28.2%</text>
           <text x="360" y="13" class="legend-muted">44 commits</text>
         </g>
 
         <g transform="translate(330 160)">
           <rect width="16" height="16" rx="3" fill="#41b883" />
           <text x="26" y="13" class="legend-name">Vue</text>
-          <text x="278" y="13" class="legend-value">7.6%</text>
-          <text x="360" y="13" class="legend-muted">12 commits</text>
+          <text x="278" y="13" class="legend-value">7.1%</text>
+          <text x="360" y="13" class="legend-muted">11 commits</text>
         </g>
 
         <g transform="translate(330 189)">
@@ -59,7 +59,7 @@
         <g transform="translate(330 218)">
           <rect width="16" height="16" rx="3" fill="#3572A5" />
           <text x="26" y="13" class="legend-name">Python</text>
-          <text x="278" y="13" class="legend-value">2.5%</text>
+          <text x="278" y="13" class="legend-value">2.6%</text>
           <text x="360" y="13" class="legend-muted">4 commits</text>
         </g>
 
@@ -70,7 +70,7 @@
           <text x="360" y="13" class="legend-muted">2 commits</text>
         </g>
   <g transform="translate(330 254)">
-    <text class="metric">209</text>
+    <text class="metric">207</text>
     <text x="62" y="0" class="metric-label">authored commits scanned</text>
     <text x="238" y="0" class="metric">7</text>
     <text x="276" y="0" class="metric-label">repos</text>
